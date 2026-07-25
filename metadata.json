@@ -1,0 +1,6 @@
+{
+  "name": "VeriHire AI",
+  "description": "Evidence-Based Explainable AI Hiring Platform with role-based dashboards, SaaS modern glassmorphism design, and professional recruitment tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
