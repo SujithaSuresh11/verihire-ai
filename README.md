@@ -91,3 +91,23 @@ npm run preview
 
 ## 🛡️ License
 Distributed under the **MIT License**. Created with passion for high-integrity talent selection.
+# VeriHire AI
+
+## About the Project
+VeriHire AI is an AI-based resume analysis and recruitment platform designed to simplify the hiring process and help evaluate candidate profiles.
+
+## Key Features
+- AI-based resume analysis
+- Candidate profile evaluation
+- Recruiter dashboard
+- Resume scoring
+
+## Technologies Used
+- React
+- JavaScript
+
+## My Contribution
+I independently worked on developing the project, including its core features and implementation, as part of a hackathon.
+
+## Project Background
+Developed as a hackathon project to explore how AI can make recruitment more efficient.
